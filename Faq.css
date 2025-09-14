@@ -1,0 +1,218 @@
+body {
+    background-color:rgb(153, 243, 243);
+    
+    text-align: center;
+    margin: 8;
+    font-family: Arial, sans-serif;
+    margin: 8px;
+    margin: top 0px; ;
+    margin: right px; ;
+    margin-bottom: 0;
+    margin: left 0px; ;
+}
+
+
+header {
+    background-color: rgb(95, 82, 92); /* Replace with your background image */
+    
+    background-image: url('background.png'); 
+    background-position: center;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: rgb(56, 78, 173);
+}
+
+
+
+
+.logo img {
+    height:50px; /* Adjust the height of the logo */
+}
+
+
+.menu ul {
+
+
+    text-align: center;
+    
+    list-style: none;
+    display: flex;
+    text-emphasis: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu li {
+    margin: 0 15px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: rgb(10, 3, 31);
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.menu a:hover {
+    color: #07f17c;  /* Change color on hover */
+}
+
+
+.icon{
+   
+    flex-basis: 6.5%;
+    padding:  8px;
+    margin: 2px;
+}
+
+
+
+.background-section {
+   
+    background-image: img('background.png'); 
+    background-size: contain;
+    background-position: center;
+    height: 23vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: rgb(226, 25, 25);
+    position: relative;
+}body {
+    background-color:rgb(153, 243, 243);
+    
+    text-align: center;
+    margin: 8;
+    font-family: Arial, sans-serif;
+    margin: 8px;
+    margin: top 0px; ;
+    margin: right px; ;
+    margin-bottom: 0;
+    margin: left 0px; ;
+}
+
+
+header {
+    background-color: rgb(95, 82, 92); /* Replace with your background image */
+    
+    background-image: url('background.png'); 
+    background-position: center;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: rgb(56, 78, 173);
+}
+
+
+
+
+.logo img {
+    height:50px; /* Adjust the height of the logo */
+}
+
+
+.menu ul {
+
+
+    text-align: center;
+    
+    list-style: none;
+    display: flex;
+    text-emphasis: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu li {
+    margin: 0 15px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: rgb(10, 3, 31);
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.menu a:hover {
+    color: #07f17c;  /* Change color on hover */
+}
+
+
+.icon{
+   
+    flex-basis: 6.5%;
+    padding:  8px;
+    margin: 2px;
+}
+
+
+
+.background-section {
+   
+    background-image: img('background.png'); 
+    background-size: contain;
+    background-position: center;
+    height: 23vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: rgb(226, 25, 25);
+    position: relative;
+}
+
+
+
+footer {
+  background-color: #67bce7;
+  color: white;
+  padding: 40px 20px 20px;
+  font-size: 14px;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-container div {
+  flex: 1;
+  min-width: 200px;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li {
+  margin: 8px 0;
+}
+
+.footer-links ul li a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.footer-links ul li a:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  border-top: 1px solid #ccc;
+  padding-top: 15px;
+  font-size: 13px;
+}
+
+

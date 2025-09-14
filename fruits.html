@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Header with Menu Bar</title>
+    <link rel="stylesheet" href="fruit.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <title>sound life</title> 
+</head>
+<body>  
+     
+
+   
+    <header>
+       
+
+        <div class="logo">
+            <a href="index.html"> <img src="assets/Logo10.svg"  ></a>
+        
+        </div>
+        
+        <nav class="menu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="Products.html">Products</a></li>
+                <li><a href="Quality_Assurance.html">Quality Assurance</a></li>
+                
+                <li><a href="contect.html">Contact US</a></li>
+
+
+            </ul>
+        </nav>
+        <div class="icon">
+            <div class="row">
+                <a href="index.html"><img src="assets/whatsapp.png" width="30" alt="icon"></a>
+                <br>
+                <a href="contect.html"><img src="assets/telephone.png" width="30" alt="icon"></a>
+                <br>
+                <a href="index.html"><img src="assets/menu1.jpeg" width="30" alt="icon"></a>
+            </div></div>
+
+
+               
+                
+<!--                
+        <li><a href="services"><img src="assets/icon.png" alt="icon"></a></li>
+        <li><a href="contect.html"><img src="assets/iconn.png" alt="icon"></a></li> -->
+        
+        
+        
+    </header>
+    
+    
+
+    <div class="homeimg">
+        <img src="assets/Fruits ..png"  width="1891">
+    
+    </div>
+
+
+
+<div class="spicetext" >
+ 
+    <h2>At Bug International, We Grow Organic Fresh Fruits Under Clean, Natural, <br> And Hygienic Conditions.</h2>
+    
+
+    </div>
+
+  <h4> We Ensure All Our Fruits Are Grown Without Pesticides Or Harmful Chemicals. Enjoy Farm-Fresh Quality At Unbeatcible <br>
+     Prices With Our Naturally Grown Fruits, </h4>
+
+
+
+
+
+
+  <div class="container">
+    <div class="sidebar1">
+      <div class="sidebar">
+      <button class="active" onclick="showContent('Pomegranate')">Pomegranate</button>
+      <button onclick="showContent('Mango')">Mango</button>
+      <button onclick="showContent('Banana')">Banana</button>
+      
+    </div></div>
+
+    <div class="content">
+      <div id="Pomegranate" class="section show">
+        <h2>Pomegranate</h2>
+        <img src="assets/Pomegranate Fragrance Oil _ Moksha Lifestyle Products.jpeg.jpg" alt="Pomegranate">
+        <p>Laboratory studies have shown that pomegranate extract can slow down. cancer call reproduction, and induce apoptosis (cel death) 
+          in concer cells. Pormegranate extract has been shown to inhibit reproduction of breast cancer cells, and may even kill some of them..</p>
+      </div>
+
+      <div id="Mango" class="section">
+        <h2>Mango</h2>
+        <img src="assets/Premium Photo _ Ripe yellow mango and sliced mango isolated.jpeg.jpg" alt="Mango">
+        <p>Mongo leaves help normalize insulin levels in the blood The traditional horne remedy involves bolling leaves in wator,
+           socking throug right the fitered decoction in the in consuming ning. Mango fruit also has a relatively low glycemic index so moderate
+            quantities I not spike your sugar levels.</p>
+      </div>
+
+      <div id="Banana" class="section">
+        <h2>Banana</h2>
+        <img src="assets/banana.jpg" alt="Banana">
+        <p>Having a banana at breakfast every day acids a nutrient to your body to support normal heart function, Sononas are rich in
+           a mineral electrolyte called potassium Adding to your diet also helps keep your healthy. Bananas have a small amount of vitamin A, 
+           a fat-soluble vitamin that is vital for protecting your eyes and norma vision.</p>
+      </div>
+
+
+    </div>
+  </div>
+
+  <script>
+    function showContent(id) {
+      document.querySelectorAll('.section').forEach(section => {
+        section.classList.remove('show');
+      });
+      document.querySelectorAll('.sidebar button').forEach(btn => {
+        btn.classList.remove('active');
+      });
+      document.getElementById(id).classList.add('show');
+      event.target.classList.add('active');
+    }
+  </script>
+</body>
+</html>
+
+
+
+
+
+    <footer>
+  <div class="footer-container">
+    <div class="footer-about">
+      <h3>About Us</h3>
+      <p>We are a global import/export company connecting suppliers and buyers worldwide.</p>
+    </div>
+
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <ul>
+         <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="Products.html">Products</a></li>
+                <li><a href="Quality_Assurance.html">Quality Assurance</a></li>
+                <li><a href="contect.html">Contact US</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h3>Contact</h3>
+      <p>Email: info@bugsinternationals.com</p>
+      <p>Phone: <br> +917698097003 <br>
+                 +917990108453</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; Dharangadhra,Surendarnagar , gujarat (India)</p>
+  </div>
+</footer>
+
+
+    
+        
+    </body>
+
+    
+
+    </html>

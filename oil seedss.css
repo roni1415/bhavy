@@ -1,0 +1,274 @@
+body {
+    background-color:rgb(153, 243, 243);
+    
+    text-align: center;
+    margin: 8;  
+    font-family: Arial, sans-serif;
+    margin: 8px;
+    margin: top 0px; 
+    margin: right px; ;
+    margin-bottom: 0;
+    margin: left 0px; ;
+}
+
+
+header {
+    background-color: rgb(252, 251, 251); /* Replace with your background image */
+    
+    background-image: url('background.png'); 
+    background-position: center;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: rgb(56, 78, 173);
+    position: fixed;
+    width: 1850PX;
+
+}
+
+
+
+
+.logo img {
+    height:50px; /* Adjust the height of the logo */
+}
+
+
+.menu ul {
+
+
+    text-align: center;
+    
+    list-style: none;
+    display: flex;
+    text-emphasis: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu li {
+    margin: 0 15px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: rgb(8, 208, 223);
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.menu a:hover {
+    color: #07f17c;  /* Change color on hover */
+}
+
+
+.icon{
+   
+    flex-basis: 6.5%;
+    padding:  8px;
+    margin: 2px;
+}
+
+
+
+.background-section {
+   
+    background-image: img('background.png'); 
+    background-size: contain;
+    background-position: center;
+    height: 23vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: rgb(226, 25, 25);
+    position: relative;
+}
+
+
+
+.touch {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+    /* background-color: #f9f9f9; */
+    box-shadow: 0 0 10px rgba(7, 236, 110, 0.1);
+    color: red;
+}
+.touch2{
+    color: #02010f;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.column {
+    flex-basis: 25%;
+    padding: 15px;
+    margin: 8px;
+    /* background-color: #f7dc6f; */
+    /* border: 1px solid #ccc; */
+    /* box-shadow: 0 0 10px rgba(7, 224, 44, 0.1); */
+}
+
+.form{
+
+    float: 25px;
+    padding: 15px;
+    margin: 8px ;
+}
+
+footer {
+  background-color: #67bce7;
+  color: white;
+  padding: 40px 20px 20px;
+  font-size: 14px;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-container div {
+  flex: 1;
+  min-width: 200px;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li {
+  margin: 8px 0;
+}
+
+.footer-links ul li a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.footer-links ul li a:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  border-top: 1px solid #ccc;
+  padding-top: 15px;
+  font-size: 13px;
+}
+
+
+
+
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  display: flex;
+  max-width: 1000px;
+  margin: 40px auto;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: white;
+}
+
+.sidebar {
+  width: 200px;
+  background-color: #0f4c5c;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar button {
+  padding: 15px;
+  border: none;
+  background-color: #0f4c5c;
+  color: white;
+  text-align: left;
+  font-size: 16px;
+  cursor: pointer;
+  border-bottom: 1px solid #1f6f7e;
+}
+
+.sidebar button:hover,
+.sidebar button.active {
+  background-color: #168aad;
+  font-weight: bold;
+}
+
+.content {
+  flex: 1;
+  padding: 20px;
+}
+
+.section {
+  display: none;
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  margin-bottom: 20px;
+}
+
+.section.show {
+  display: block;
+}
+
+.section h2 {
+  background-color: #0f4c5c;
+  color: white;
+  padding: 10px;
+  border-radius: 6px 6px 0 0;
+  margin-top: 0;
+}
+
+.section img {
+  max-width: 200px;
+  margin: 15px 0;
+  display: block;
+}
+
+
+
+
+.spicetext {
+ 
+  font-family: 'Poppins', sans-serif;
+  font-size: 20px;
+  font-weight: 800;
+  background: linear-gradient(90deg, #ff6a00, #ee0979);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-align: center;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+  animation: fadeInUp 1.5s ease-out both;
+}
+
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
